@@ -1,0 +1,13 @@
+<Usuarios>
+    <Usuario>
+        <Nombre>Carlos</Nombre>
+        <Apellido>Pérez</Apellido>
+        <DNI>87654321B</DNI>
+        <Telefonos>
+            <Telefono>611123456</Telefono>
+        </Telefonos>
+        <Correos>
+            <Correo>carlos@example.com</Correo>
+        </Correos>
+    </Usuario>
+</Usuarios>

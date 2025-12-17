@@ -1,0 +1,7 @@
+{
+  "nombre": "Carlos",
+  "apellido": "Gómez",
+  "dni": "12345678A",
+  "correos": ["carlos@gmail.com", "c.gomez@empresa.com"],
+  "telefonos": ["600123456", "911223344"]
+}

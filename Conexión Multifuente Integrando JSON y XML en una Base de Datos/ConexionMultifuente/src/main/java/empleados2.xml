@@ -1,0 +1,14 @@
+<empleados>
+    <empleado>
+        <nombre>Ana</nombre>
+        <apellido>Pérez</apellido>
+        <dni>98765432B</dni>
+        <correos>
+            <correo>ana@outlook.com</correo>
+        </correos>
+        <telefonos>
+            <telefono>611998877</telefono>
+            <telefono>900334455</telefono>
+        </telefonos>
+    </empleado>
+</empleados>

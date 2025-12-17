@@ -1,0 +1,9 @@
+[
+  {
+    "nombre": "Lola",
+    "apellido": "García",
+    "dni": "12345678A",
+    "telefonos": ["600123456", "600654321"],
+    "correos": ["lola@example.com", "lg@example.com"]
+  }
+]
